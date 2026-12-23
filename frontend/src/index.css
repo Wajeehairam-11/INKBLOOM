@@ -4954,3 +4954,30 @@ select {
     display: none;
   }
 }
+/* Comment Delete Button */
+
+.delete-comment-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: 1px solid #ead8d3;
+  border-radius: 20px;
+  background: transparent;
+  color: #b45b50;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.delete-comment-btn:hover {
+  background: #fff0ec;
+  border-color: #d8a49a;
+}
+
+.delete-comment-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

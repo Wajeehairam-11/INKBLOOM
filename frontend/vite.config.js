@@ -6,9 +6,10 @@ export default defineConfig({
   plugins: [
     react(),
 
-    VitePWA({
-      registerType: "autoUpdate",
-
+   VitePWA({
+  registerType: "autoUpdate",
+  injectRegister: null,
+  
       includeAssets: [
         "favicon.ico",
         "favicon.svg",
