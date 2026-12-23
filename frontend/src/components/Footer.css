@@ -1,0 +1,277 @@
+.footer {
+    background: #EAD9B5;
+  color: #35312B;
+  padding: 55px 7% 20px;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.3fr;
+  gap: 50px;
+  padding-bottom: 40px;
+}
+
+.footer .logo {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer .logo span {
+  color: #d28b58;
+}
+
+.footer-brand p {
+  color: #d6ded7;
+  margin: 10px 0;
+}
+
+.footer-tagline,
+.footer-support span {
+  color: #b9c9bd;
+  font-size: 12px;
+}
+
+.footer-links,
+.footer-support {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.footer-links h4,
+.footer-support h4 {
+  font-size: 15px;
+  margin: 0 0 8px;
+  color: #f2b88c;
+}
+
+.footer-links a {
+  color: #d6ded7;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #f2b88c;
+}
+
+.footer-support p {
+  color: #d6ded7;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.footer-feedback-btn {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #d28b58;
+  color: #193f32;
+  border: none;
+  padding: 12px 17px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.footer-feedback-btn:hover {
+  background: #f2b88c;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.15);
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #b9c9bd;
+  font-size: 12px;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+.feedback-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(53, 49, 43, 0.65);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.feedback-modal {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  max-height: 90vh;
+  overflow-y: auto;
+ background: #FFFCF7;
+color: #35312B;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 20px 70px rgba(0,0,0,0.2);
+}
+
+.feedback-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  border: none;
+  background: #F2EBDD;
+color: #35312B;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.feedback-eyebrow {
+ color: #A98543;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.feedback-modal h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  margin: 10px 0;
+}
+
+.feedback-description {
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.feedback-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.feedback-modal label {
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.feedback-modal input,
+.feedback-modal textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #EAE2D3;
+color: #35312B;
+  border-radius: 8px;
+  background: white;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  color: #193f32;
+}
+
+.feedback-modal input:focus,
+.feedback-modal textarea:focus {
+  border-color: #C6A15B;
+}
+
+.feedback-modal textarea {
+  resize: vertical;
+}
+
+.feedback-types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 5px 0;
+}
+
+.feedback-types button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 11px;
+  border: 1px solid #e1e5dd;
+  background: white;
+  color: #526257;
+  border-radius: 8px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.feedback-types button.selected {
+ background: #F2EBDD;
+color: #8B672D;
+border-color: #C6A15B;
+}
+
+.feedback-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  background: #C6A15B;
+color: #FFFFFF;
+  border: none;
+  padding: 14px;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.feedback-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.feedback-status {
+  font-size: 12px;
+  padding: 10px;
+  border-radius: 7px;
+}
+
+.feedback-status.success {
+  color: #526B45;
+background: #EEF3E8;
+}
+
+.feedback-status.error {
+  color: #a34438;
+  background: #fff0ed;
+}
+
+.feedback-email-note {
+  color: #999;
+  font-size: 11px;
+  text-align: center;
+  margin: 18px 0 0;
+}
+
+@media (max-width: 700px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .feedback-modal {
+    padding: 25px 20px;
+  }
+}
