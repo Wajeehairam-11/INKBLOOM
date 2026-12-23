@@ -119,10 +119,9 @@ function BlogDetails() {
     try {
       setSubmitting(true);
 
-      await API.post("/comments", {
-        blogId: id,
-        content: commentText.trim(),
-      });
+     await API.post(`/comments/${id}`, {
+  content: commentText.trim(),
+});
 
       setCommentText("");
       await fetchComments();
